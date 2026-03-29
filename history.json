@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2026-03-29T09:45:05.518275",
+    "command": "abrir brave",
+    "response": "Desculpe, não entendi. Tente: pesquise, analise seu código, abra, analise sistema ou sair."
+  },
+  {
+    "timestamp": "2026-03-29T09:51:56.134202",
+    "command": "analisar sistema",
+    "response": "Desculpe, não entendi. Tente: pesquise, analise seu código, abra, analise sistema ou sair."
+  }
+]

@@ -1,0 +1,65 @@
+2026-03-28 23:26:56,023 [INFO] Could not import comtypes.gen, trying to create it.
+2026-03-28 23:26:56,024 [INFO] Created comtypes.gen directory: 'C:\Users\efrai\Documents\GitHub\the_jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-28 23:26:56,024 [INFO] Writing __init__.py file: 'C:\Users\efrai\Documents\GitHub\the_jarvis\.venv\Lib\site-packages\comtypes\gen\__init__.py'
+2026-03-28 23:26:56,041 [INFO] Using writeable comtypes cache directory: 'C:\Users\efrai\Documents\GitHub\the_jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-28 23:26:56,075 [INFO] Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-03-28 23:26:56,079 [INFO] # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-03-28 23:26:56,165 [INFO] # Generating comtypes.gen.SpeechLib
+2026-03-28 23:26:56,174 [INFO] Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-03-28 23:26:56,175 [INFO] # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-03-28 23:26:56,181 [INFO] # Generating comtypes.gen.stdole
+2026-03-28 23:28:52,299 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\efrai\\Documents\\GitHub\\the_jarvis\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-28 23:28:52,301 [INFO] Using writeable comtypes cache directory: 'C:\Users\efrai\Documents\GitHub\the_jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-28 23:28:52,657 [INFO] Juh inicializada em Windows
+2026-03-28 23:32:43,502 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\efrai\\Documents\\GitHub\\the_jarvis\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-28 23:32:43,503 [INFO] Using writeable comtypes cache directory: 'C:\Users\efrai\Documents\GitHub\the_jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-28 23:32:43,638 [INFO] Juh inicializada em Windows
+2026-03-28 23:38:16,558 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\efrai\\Documents\\GitHub\\the_jarvis\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-28 23:38:16,560 [INFO] Using writeable comtypes cache directory: 'C:\Users\efrai\Documents\GitHub\the_jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-28 23:38:16,899 [INFO] Juh inicializada em Windows
+2026-03-29 09:44:54,440 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\efrai\\Documents\\GitHub\\the_jarvis\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-29 09:44:54,441 [INFO] Using writeable comtypes cache directory: 'C:\Users\efrai\Documents\GitHub\the_jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-29 09:44:54,512 [WARNING] Erro ao inicializar pyttsx3: [WinError -2147221008] CoInitialize não foi chamado
+2026-03-29 09:44:55,543 [INFO] Juh inicializada em Windows
+2026-03-29 09:44:55,544 [INFO] Juh: Olá! Eu sou a Juh, sua assistente AI. Diga um comando ou digite algo.
+2026-03-29 09:44:55,547 [INFO] Backup automático criado: .\backup_juh_20260329.zip
+2026-03-29 09:44:56,237 [INFO] Juh: Estou ouvindo. Fale agora.
+2026-03-29 09:44:57,629 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:44:58,514 [WARNING] Reconhecimento de voz falhou: 
+2026-03-29 09:45:05,517 [INFO] Juh: Desculpe, não entendi. Tente: pesquise, analise seu código, abra, analise sistema ou sair.
+2026-03-29 09:45:05,733 [INFO] Juh: Estou ouvindo. Fale agora.
+2026-03-29 09:45:07,584 [WARNING] Reconhecimento de voz falhou: 
+2026-03-29 09:45:15,329 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:45:32,653 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:45:50,525 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:46:08,554 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:46:26,392 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:46:44,291 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:47:02,163 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:47:20,006 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:47:37,991 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:47:55,984 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:48:14,104 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:48:32,121 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:48:50,151 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:49:00,569 [INFO] Juh: Atenção: memória RAM acima de 90%, atualmente em 90%.
+2026-03-29 09:49:08,247 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:49:26,260 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:49:44,374 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:50:02,289 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:50:20,036 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:50:37,727 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:50:55,585 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:51:13,341 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:51:31,073 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:51:40,418 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\efrai\\Documents\\GitHub\\the_jarvis\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-03-29 09:51:40,419 [INFO] Using writeable comtypes cache directory: 'C:\Users\efrai\Documents\GitHub\the_jarvis\.venv\Lib\site-packages\comtypes\gen'
+2026-03-29 09:51:40,481 [WARNING] Erro ao inicializar pyttsx3: [WinError -2147221008] CoInitialize não foi chamado
+2026-03-29 09:51:40,551 [INFO] Juh inicializada em Windows
+2026-03-29 09:51:40,551 [INFO] Juh: Olá! Eu sou a Juh, sua assistente AI. Diga um comando ou digite algo.
+2026-03-29 09:51:40,855 [INFO] Juh: Estou ouvindo. Fale agora.
+2026-03-29 09:51:42,582 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:51:42,774 [WARNING] Reconhecimento de voz falhou: 
+2026-03-29 09:51:56,133 [INFO] Juh: Desculpe, não entendi. Tente: pesquise, analise seu código, abra, analise sistema ou sair.
+2026-03-29 09:51:59,981 [WARNING] Não foi possível ler temperaturas: module 'psutil' has no attribute 'sensors_temperatures'
+2026-03-29 09:57:36,361 [INFO] Juh: Encerrando agora. Até mais!
